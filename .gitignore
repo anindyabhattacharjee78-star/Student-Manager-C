@@ -1,0 +1,10 @@
+# Executable files
+*.exe
+manager
+
+# Data files
+*.dat
+student_records.dat
+
+# VS Code settings
+.vscode/
